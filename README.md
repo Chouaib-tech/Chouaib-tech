@@ -20,7 +20,7 @@
 <!-- ABOUT -->
 <h2>About Me</h2>
 
-<img src="https://user-images.githubusercontent.com/109727844/208532902-bd867df1-88a8-4410-90c4-74d054fd1bc2.gif" width="280" align="right" />
+<img src="./assets/chouaib-coding-animated.gif" width="300" align="right" alt="Chouaib coding" />
 
 <p>
 I'm a <b>Full-Stack Developer</b> from Algeria, graduated from Université Badji Mokhtar Annaba.
